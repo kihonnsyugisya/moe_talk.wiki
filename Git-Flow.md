@@ -12,7 +12,7 @@ feature: 機能開発
 # プレフィックス一覧  
 feat: 新規  
 fix: バグ修正  
-update: バグではない機能修正 
+update: バグではない機能修正  
 delete: 削除  
 move: ファイル移動  
 t：　空白,フォーマットなど  
